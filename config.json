@@ -1,0 +1,96 @@
+{
+  "pipeline": {
+    "name": "CtReconstructionDevelopment",
+    "global": {
+        "input_folder": "measurement_data\\lego_2\\LEGO_0812.260312_test_1.",
+        "number_of_recordings": 60,
+        "pixel_size_at_detector": 0.0742,
+        "pixel_size_at_target": 0.02,
+        "detector_target_distance": 360,
+        "voxel_size": 0.1,
+        "voxel_coutnt": [800,400,400]
+        },
+    "steps": [
+        {
+            "name": "Missaligned Axis Correction",
+            "enabled": false,
+            "function": "axis_corr",
+            "params": {
+                "reference_data_folder": "measurement_data\\lego_2_corr\\LEGO_0812.260312_test2.",
+                "bin_threshold": 4000,
+                "hor_half_size": 400,
+                "ver_half_size": 200,
+                "frame_mutiplyer": 2.5,
+                "debug": false
+            }
+        },
+        {
+            "name": "Beam Hardening Correction",
+            "enabled": true,
+            "function": "beam_hardening_corr",
+            "params": {
+                "ref_image_path": "measurement_data\\gamma\\LEGO_0812.gamma_test.1.png",
+                "ref_line_integral": [0, 2, 4, 5.9, 7.8, 9.8],
+                "ref_bbox": [
+                    [
+                        [122, 232],
+                        [94, 229]
+                    ],
+                    [
+                        [372, 442],
+                        [327, 551]
+                    ],
+                    [
+                        [501, 569],
+                        [329, 542]
+                    ],
+                    [
+                        [613, 680],
+                        [321, 542]
+                    ],
+                    [
+                        [715, 781],
+                        [317, 540]
+                    ],
+                    [
+                        [829, 883],
+                        [308, 542]
+                    ]
+                ],
+                "debug": false
+            }
+        },
+        {
+            "name": "2D reconstruction",
+            "enabled": true,
+            "function": "recon2d",
+            "params": {
+                "start_slice": 200,
+                "end_slice": 800,
+                "num_of_slice": 200,
+                "debug" : true
+            }
+        },
+        {
+            "name": "Save Progres",
+            "enabled": false,
+            "function": "save_progres",
+            "params": {
+                "save_path": "reconstruction_data\\",
+                "debug" : true
+            }
+        },
+        {
+          "name": "Save Video",
+          "enabled": false,
+          "function": "video_generator",
+          "params": {
+              "save_path": "output_data\\",
+              "filetype": "avi",
+              "slicedim": 2,
+              "debug" : false
+          }
+        }
+    ]
+  }
+}
