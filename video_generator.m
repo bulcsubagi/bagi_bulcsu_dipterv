@@ -1,32 +1,37 @@
 function output = video_generator(input, params)
 save_path = params.save_path;
-filetype = params.filetype;
 slicedim = params.slicedim;
 debug = params.debug;
-
 
 if ~exist(save_path, 'dir')
     mkdir(save_path);
 end
 
-filename = "video_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm')) + ".";
+input = double(input);
+input_min = min(input(:));
+input_range = max(input(:)) - input_min;
+working_data = (input - input_min) / max(input_range, eps);
 
-working_data = input/max(input(:));
+if size(working_data, 1) == 1
+    filename = save_path + "\slice_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm')) + ".png";
+    imwrite(squeeze(working_data), filename);
+else
+    filename = "video_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm')) + ".avi";
+    v = VideoWriter(save_path + filename);
+    open(v)
 
-v = VideoWriter(save_path + filename + filetype);
-open(v)
+    for n = 1:size(working_data, slicedim)
+        idx = repmat({':'}, 1, ndims(working_data));
+        idx{slicedim} = n;
+        img = squeeze(working_data(idx{:}));
+        writeVideo(v, img);
+    end
 
-for n = 1:size(working_data, slicedim)
-    idx = repmat({':'}, 1, ndims(working_data));
-    idx{slicedim} = n;
-    img = squeeze(working_data(idx{:}));
-    writeVideo(v, img);
-end
+    close(v)
 
-close(v)
-
-if debug
-    fprintf('Video saved to: %s\n', (save_path + filename + filetype));
+    if debug
+        fprintf('Video saved to: %s\n', (save_path + filename + filetype));
+    end
 end
 
 output = input;
