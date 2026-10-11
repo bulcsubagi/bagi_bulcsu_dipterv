@@ -1,29 +1,40 @@
 {
   "pipeline": {
-    "name": "CtReconstructionDevelopment",
+    "name": "2dCtReconstructionDevelopment",
     "global": {
-        "input_folder": "measurement_data\\lego_2\\LEGO_0812.260312_test_1.",
+        "input_folder": "measurement_data\\3_dc_motor\\LEGO_0812.dc_motor.",
         "number_of_recordings": 60,
+        "recon_angle_offset": 0,
         "pixel_size_at_detector": 0.0742,
         "pixel_size_at_target": 0.02,
         "detector_target_distance": 360,
-        "voxel_size": 0.1,
+        "voxel_size": 0.04,
         "voxel_coutnt": [800,400,400]
         },
     "steps": [
         {
             "name": "Missaligned Axis Correction",
-            "enabled": false,
+            "enabled": true,
             "function": "axis_corr",
             "params": {
-                "reference_data_folder": "measurement_data\\lego_2_corr\\LEGO_0812.260312_test2.",
+                "reference_data_folder": "measurement_data\\3_corr\\LEGO_0812.coax.",
                 "bin_threshold": 4000,
-                "hor_half_size": 400,
-                "ver_half_size": 200,
+                "hor_half_size": 600,
+                "ver_half_size": 350,
                 "frame_mutiplyer": 2.5,
                 "debug": false
             }
         },
+                {
+          "name": "Save Video",
+          "enabled": false,
+          "function": "video_generator",
+          "params": {
+              "save_path": "output_data\\",
+              "slicedim": 1,
+              "debug" : false
+          }
+                },
         {
             "name": "Beam Hardening Correction",
             "enabled": true,
@@ -65,9 +76,9 @@
             "enabled": true,
             "function": "recon2d",
             "params": {
-                "start_slice": 200,
-                "end_slice": 800,
-                "num_of_slice": 200,
+                "start_slice": 1,
+                "end_slice": 1000,
+                "num_of_slice": 100,
                 "debug" : true
             }
         },
@@ -82,12 +93,11 @@
         },
         {
           "name": "Save Video",
-          "enabled": false,
+          "enabled": true,
           "function": "video_generator",
           "params": {
               "save_path": "output_data\\",
-              "filetype": "avi",
-              "slicedim": 2,
+              "slicedim": 1,
               "debug" : false
           }
         }

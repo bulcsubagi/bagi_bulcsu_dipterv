@@ -1,0 +1,25 @@
+{
+  "pipeline": {
+    "name": "Volume_postproc_development",
+    "global": {
+        "input_folder": "reconstruction_data\\progress_2026_10_09_08_01.mat",
+        "number_of_recordings": 60,
+        "recon_angle_offset": 0,
+        "pixel_size_at_detector": 0.0742,
+        "pixel_size_at_target": 0.02,
+        "detector_target_distance": 360,
+        "voxel_size": 0.04,
+        "voxel_coutnt": [800,400,400]
+        },
+    "steps": [
+        {
+          "name": "Volume view",
+          "enabled": true,
+          "function": "volume_view",
+          "params": {
+              "type": "volumeView"
+          }
+        }
+    ]
+  }
+}

@@ -9,7 +9,6 @@ debug = params.debug;
 
 measure_num = params.number_of_recordings;
 
-
 reference_data = loadData(ref_folder, measure_num );
 
 image_bin  = (reference_data<bin_threshold);
