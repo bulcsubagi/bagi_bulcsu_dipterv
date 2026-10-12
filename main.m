@@ -12,8 +12,8 @@ clear;
 clc;
 
 %% Paths
-% configFile = "configs\2d_recon_config.json";
-configFile = "configs\postproc_config.json";
+configFile = "configs\3d_recon_config.json";
+% configFile = "configs\postproc_config.json";
 
 %% Load configuration
 cfg = jsondecode(fileread(configFile));
