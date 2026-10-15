@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<InspectionProgram xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="LEGO_0812" Version="1" FormatVersion="5.0" Id="d310ea80-1f91-4955-9044-d921210e1c4f" ItemTreeRootId="134e0388-7016-4fc5-9f85-9b1a780400fe">
+  <ItemTreeRoot Name="_LEGO_0812" Id="134e0388-7016-4fc5-9f85-9b1a780400fe" ItemType="Board" Bounds="-871.902999999999,-276.802246093749,0,1536.00000012207,864.000244093749,1.6">
+    <ExecutionConditions />
+    <Childs>
+      <InspectionItemGroup Name="1" Id="483677f5-b8f8-4f85-a79f-61e952acc3f5" ItemType="Module" Bounds="-871.402999999998,-276.302246093748,0,1535.00000012206,863.000244093746,1.6">
+        <ExecutionConditions />
+        <Childs>
+          <InspectionItemGroup Name="Dummy" Id="b9566eab-db03-4ecf-8391-0005846988da" ItemType="Device" Bounds="-871.402999999998,-276.302246093748,0,1535.00000012206,863.000244093746,0">
+            <ExecutionConditions />
+            <Childs>
+              <InspectionItem Name="Dummy" Id="25c850f5-2e6e-4b23-95a0-a0496d02523f" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999996,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.403000000001,154.697998,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <ExecutionConditions />
+                <CommandIds>
+                  <guid>409d65c9-9507-4424-8513-e13630e4dee9</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="cca32b24-6bc3-4ce8-88be-a032dc467228" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402999877931,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <ExecutionConditions />
+                <CommandIds>
+                  <guid>b5ca3278-4803-46d8-91bd-9079330fbe92</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+            </Childs>
+          </InspectionItemGroup>
+        </Childs>
+      </InspectionItemGroup>
+    </Childs>
+  </ItemTreeRoot>
+  <InspectionCommands>
+    <AcqCommand Name="Dummy" Id="409d65c9-9507-4424-8513-e13630e4dee9" VoiSize="1,1,0" AcqTypeSpecId="fa122ef7-7b52-464a-94ca-69507e025db7">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AlgCommand Name="Dummy" Id="ba40e320-c2b6-473b-8bca-4d5277dded98">
+      <CommandType>Clf</CommandType>
+      <AlgorithmAction AlgorithmName="Dummy" AlgorithmVersion="5.0.0.0" />
+    </AlgCommand>
+    <AlgCommand Name="Dummy" Id="4087b690-8dd7-411d-808e-c39ba0f2e106">
+      <CommandType>Alg</CommandType>
+      <AlgorithmAction AlgorithmName="Dummy" AlgorithmVersion="5.0.0.0" />
+    </AlgCommand>
+    <AcqCommand Name="Dummy" Id="b5ca3278-4803-46d8-91bd-9079330fbe92" VoiSize="1,1,0" AcqTypeSpecId="40062c95-7c5f-4597-95b4-400f3e8fb90f">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+  </InspectionCommands>
+  <AcqTypeSpecs>
+    <AcqTypeSpec Name="LEGO_01_1" Id="fa122ef7-7b52-464a-94ca-69507e025db7" ViewKind="Xray">
+      <ViewFields />
+    </AcqTypeSpec>
+    <AcqTypeSpec Name="LEGO_01_2" Id="40062c95-7c5f-4597-95b4-400f3e8fb90f" ViewKind="Xray">
+      <ViewFields />
+    </AcqTypeSpec>
+  </AcqTypeSpecs>
+  <Layers>
+    <Layer Name="Bottom" Id="5c5122a2-bdb3-4ca3-8891-eed867924f81" />
+  </Layers>
+  <HeadProperties>
+    <InspectionProgramProperty Key="ImageBorder">
+      <Value xsi:type="xsd:string">50</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="SequenceOptimizationMethod">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="ViewOptimizationMethod">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="OptimizationLevel">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="Prioritization">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="IsolateModules">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="GroupStacks">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="GroupVolumes">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </InspectionProgramProperty>
+  </HeadProperties>
+  <InspectionVariants />
+</InspectionProgram>

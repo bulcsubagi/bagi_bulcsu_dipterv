@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<ChangeLog xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" InspectionProgramId="d310ea80-1f91-4955-9044-d921210e1c4f" InspectionProgramVersion="3">
+  <ChangeRecords>
+    <TeachAndGoRecord Name="2025-08-12 11:14:58.439" ChangeRecordType="TeachAndGoCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:14:58.4391515+02:00" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:24:37.2869617+02:00" Version="1" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:27:41.2089594+02:00" Version="1" />
+    <TeachAndGoRecord Name="2025-08-12 11:27:45.235" ChangeRecordType="TeachAndGoCommand" AffectedId="00000000-0000-0000-0000-000000000000" TimeStamp="2025-08-12T11:27:45.2358988+02:00" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:33:00.7275649+02:00" Version="2" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:34:40.0523614+02:00" Version="2" />
+    <TeachAndGoRecord Name="2025-08-12 11:34:41.844" ChangeRecordType="TeachAndGoCommand" AffectedId="00000000-0000-0000-0000-000000000000" TimeStamp="2025-08-12T11:34:41.8444318+02:00" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:48:32.3858119+02:00" Version="3" />
+  </ChangeRecords>
+</ChangeLog>

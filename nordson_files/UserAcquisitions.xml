@@ -1,0 +1,833 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="AcquisitionSettingsTableName">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="TableOffset" msdata:DataType="Mxt.GraphicsProcessing.Geometry.PointD, Mxt.GraphicsProcessing, Version=5.8.9.0, Culture=neutral, PublicKeyToken=null" type="xs:anyType" minOccurs="0" msdata:Ordinal="31" />
+                <xs:element name="Pixel" msdata:DataType="System.Drawing.Size, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" type="xs:anyType" minOccurs="0" msdata:Ordinal="44" />
+              </xs:sequence>
+              <xs:attribute name="UseOffAxisPosition" type="xs:boolean" />
+              <xs:attribute name="Active" type="xs:boolean" />
+              <xs:attribute name="ParkDetector" type="xs:boolean" />
+              <xs:attribute name="Type" type="xs:string" />
+              <xs:attribute name="CameraName" type="xs:string" />
+              <xs:attribute name="CurrentReference" type="xs:float" />
+              <xs:attribute name="PlateOffset" type="xs:string" />
+              <xs:attribute name="DarkImage" type="xs:string" />
+              <xs:attribute name="LightImage" type="xs:string" />
+              <xs:attribute name="MinImage" type="xs:string" />
+              <xs:attribute name="MaxImage" type="xs:string" />
+              <xs:attribute name="LightReference" type="xs:int" />
+              <xs:attribute name="DarkReference" type="xs:int" />
+              <xs:attribute name="MinReference" type="xs:int" />
+              <xs:attribute name="MinImageMeanGV" type="xs:int" />
+              <xs:attribute name="MaxReference" type="xs:int" />
+              <xs:attribute name="MaxImageMeanGV" type="xs:int" />
+              <xs:attribute name="LightPlateOffset" type="xs:string" />
+              <xs:attribute name="DarkPlateOffset" type="xs:string" />
+              <xs:attribute name="GammaCorrectionMethod" type="xs:int" />
+              <xs:attribute name="Voltage" type="xs:double" />
+              <xs:attribute name="Current" type="xs:double" />
+              <xs:attribute name="Spot" type="xs:int" />
+              <xs:attribute name="LockZAxis" type="xs:boolean" />
+              <xs:attribute name="ZAxis" type="xs:double" />
+              <xs:attribute name="UAxis" type="xs:double" />
+              <xs:attribute name="VAxis" type="xs:double" />
+              <xs:attribute name="WAxis" type="xs:double" />
+              <xs:attribute name="AAxis" type="xs:double" />
+              <xs:attribute name="BAxis" type="xs:double" />
+              <xs:attribute name="CAxis" type="xs:double" />
+              <xs:attribute name="PixelPerMM" type="xs:double" />
+              <xs:attribute name="Angle" type="xs:double" />
+              <xs:attribute name="Elevation" type="xs:double" />
+              <xs:attribute name="LockAngle" type="xs:boolean" />
+              <xs:attribute name="Average" type="xs:int" />
+              <xs:attribute name="Integration" type="xs:int" />
+              <xs:attribute name="Exposure" type="xs:double" />
+              <xs:attribute name="Gain" type="xs:double" />
+              <xs:attribute name="AdcLow" type="xs:double" />
+              <xs:attribute name="AdcHigh" type="xs:double" />
+              <xs:attribute name="EntryWindowSize" type="xs:double" />
+              <xs:attribute name="ObjectDetectorDistance" type="xs:double" />
+              <xs:attribute name="DetectorPixelSize" type="xs:double" />
+              <xs:attribute name="ScanSpeed" type="xs:double" />
+              <xs:attribute name="Zoom" type="xs:boolean" />
+              <xs:attribute name="FStop" type="xs:double" />
+              <xs:attribute name="SFTAlgorithmName" type="xs:string" />
+              <xs:attribute name="SFTAlgorithmVersion" type="xs:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="AcquisitionGroupsTableName">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaxImageSize" msdata:DataType="System.Drawing.Size, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" type="xs:anyType" minOccurs="0" msdata:Ordinal="2" />
+                <xs:element name="Resolution" msdata:DataType="System.Windows.Media.Media3D.Size3D, PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" type="xs:anyType" minOccurs="0" msdata:Ordinal="4" />
+                <xs:element name="Dimension" msdata:DataType="System.Windows.Media.Media3D.Size3D, PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" type="xs:anyType" minOccurs="0" msdata:Ordinal="5" />
+                <xs:element name="SizeMM" msdata:DataType="System.Windows.Media.Media3D.Size3D, PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" type="xs:anyType" minOccurs="0" msdata:Ordinal="6" />
+              </xs:sequence>
+              <xs:attribute name="AcqsCollectionString" type="xs:string" />
+              <xs:attribute name="Group" type="xs:string" />
+              <xs:attribute name="DetectorPixelSize" type="xs:double" />
+              <xs:attribute name="ZOffset" type="xs:double" />
+              <xs:attribute name="VolumeSliceScale" type="xs:double" />
+              <xs:attribute name="RecoAlgorithmName" type="xs:string" />
+              <xs:attribute name="RecoAlgorithmVersion" type="xs:string" />
+              <xs:attribute name="CAMode" type="xs:boolean" />
+              <xs:attribute name="JitterCorrection" type="xs:boolean" />
+              <xs:attribute name="Angle" type="xs:float" />
+              <xs:attribute name="AngleStart" type="xs:float" />
+              <xs:attribute name="Elevation" type="xs:float" />
+              <xs:attribute name="NumberProjections" type="xs:unsignedInt" />
+              <xs:attribute name="MaxReference" type="xs:int" />
+              <xs:attribute name="MaxCurrent" type="xs:float" />
+              <xs:attribute name="SkipRotation" type="xs:boolean" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="20" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="20Dark" LightImage="20Light" MinImage="20Min" MaxImage="20Max" LightReference="8000" DarkReference="500" MinReference="350" MinImageMeanGV="432" MaxReference="9150" MaxImageMeanGV="9189" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="160" Spot="0" LockZAxis="true" ZAxis="76.844" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="51.4" Angle="0" Elevation="0" LockAngle="false" Average="2" Integration="1" Exposure="120" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="15" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="15Dark" LightImage="15Light" MinImage="15Min" MaxImage="15Max" LightReference="220" DarkReference="40" MinReference="40" MinImageMeanGV="0" MaxReference="240" MaxImageMeanGV="0" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="1" Voltage="110" Current="40" Spot="0" LockZAxis="true" ZAxis="131.56" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="68.53" Angle="0" Elevation="0" LockAngle="false" Average="2" Integration="1" Exposure="84" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="201" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="201Dark" LightImage="201Light" MinImage="201Min" MaxImage="201Max" LightReference="180" DarkReference="35" MinReference="40" MinImageMeanGV="0" MaxReference="240" MaxImageMeanGV="5277" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="1" Voltage="110" Current="50" Spot="0" LockZAxis="true" ZAxis="89.34" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="51.4" Angle="0" Elevation="0" LockAngle="false" Average="4" Integration="1" Exposure="66" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="151" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="151Dark" LightImage="151Light" MinImage="151Min" MaxImage="151Max" LightReference="180" DarkReference="35" MinReference="40" MinImageMeanGV="0" MaxReference="240" MaxImageMeanGV="0" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="1" Voltage="110" Current="40" Spot="0" LockZAxis="true" ZAxis="131.56" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="68.53" Angle="0" Elevation="0" LockAngle="false" Average="4" Integration="1" Exposure="68" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="25" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="25Dark" LightImage="25Light" MinImage="25Min" MaxImage="25Max" LightReference="220" DarkReference="40" MinReference="40" MinImageMeanGV="0" MaxReference="240" MaxImageMeanGV="0" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="1" Voltage="110" Current="65" Spot="0" LockZAxis="true" ZAxis="31.24" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="41.12" Angle="0" Elevation="0" LockAngle="false" Average="2" Integration="1" Exposure="96" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="251" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="251Dark" LightImage="251Light" MinImage="251Min" MaxImage="251Max" LightReference="180" DarkReference="35" MinReference="40" MinImageMeanGV="0" MaxReference="240" MaxImageMeanGV="0" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="1" Voltage="110" Current="65" Spot="0" LockZAxis="true" ZAxis="31.24" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="41.12" Angle="0" Elevation="0" LockAngle="false" Average="4" Integration="1" Exposure="78" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="false" ParkDetector="false" Type="20_TEST" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="20_TESTDark" LightImage="20_TESTLight" MinImage="20_TESTMin" MaxImage="20_TESTMax" LightReference="8000" DarkReference="500" MinReference="450" MinImageMeanGV="472" MaxReference="15000" MaxImageMeanGV="14998" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="150" Spot="0" LockZAxis="true" ZAxis="180" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="0" CAxis="0" PixelPerMM="51.4" Angle="0" Elevation="0" LockAngle="false" Average="8" Integration="1" Exposure="129" Gain="1" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="8" SFTAlgorithmName="SFT" SFTAlgorithmVersion="0.0.0.0">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark" LightImage="LEGO_01Light" MinImage="LEGO_01Min" MaxImage="LEGO_01Max" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="89.819997258911215" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1">
+    <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <X>0</X>
+      <Y>0</Y>
+    </TableOffset>
+    <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <Width>1536</Width>
+      <Height>864</Height>
+    </Pixel>
+  </AcquisitionSettingsTableName>
+  <AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_1" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_1" LightImage="LEGO_01Light_1" MinImage="LEGO_01Min_1" MaxImage="LEGO_01Max_1" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-145" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_2" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_2" LightImage="LEGO_01Light_2" MinImage="LEGO_01Min_2" MaxImage="LEGO_01Max_2" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-140" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_3" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_3" LightImage="LEGO_01Light_3" MinImage="LEGO_01Min_3" MaxImage="LEGO_01Max_3" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-135" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_4" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_4" LightImage="LEGO_01Light_4" MinImage="LEGO_01Min_4" MaxImage="LEGO_01Max_4" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-130" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_5" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_5" LightImage="LEGO_01Light_5" MinImage="LEGO_01Min_5" MaxImage="LEGO_01Max_5" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-125" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_6" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_6" LightImage="LEGO_01Light_6" MinImage="LEGO_01Min_6" MaxImage="LEGO_01Max_6" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-120" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_7" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_7" LightImage="LEGO_01Light_7" MinImage="LEGO_01Min_7" MaxImage="LEGO_01Max_7" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-115" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_8" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_8" LightImage="LEGO_01Light_8" MinImage="LEGO_01Min_8" MaxImage="LEGO_01Max_8" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-110" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_9" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_9" LightImage="LEGO_01Light_9" MinImage="LEGO_01Min_9" MaxImage="LEGO_01Max_9" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-105" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_10" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_10" LightImage="LEGO_01Light_10" MinImage="LEGO_01Min_10" MaxImage="LEGO_01Max_10" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-100" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_11" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_11" LightImage="LEGO_01Light_11" MinImage="LEGO_01Min_11" MaxImage="LEGO_01Max_11" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-95" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_12" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_12" LightImage="LEGO_01Light_12" MinImage="LEGO_01Min_12" MaxImage="LEGO_01Max_12" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-90" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_13" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_13" LightImage="LEGO_01Light_13" MinImage="LEGO_01Min_13" MaxImage="LEGO_01Max_13" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-85" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_14" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_14" LightImage="LEGO_01Light_14" MinImage="LEGO_01Min_14" MaxImage="LEGO_01Max_14" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-80" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_15" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_15" LightImage="LEGO_01Light_15" MinImage="LEGO_01Min_15" MaxImage="LEGO_01Max_15" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-75" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_16" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_16" LightImage="LEGO_01Light_16" MinImage="LEGO_01Min_16" MaxImage="LEGO_01Max_16" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-70" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_17" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_17" LightImage="LEGO_01Light_17" MinImage="LEGO_01Min_17" MaxImage="LEGO_01Max_17" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-65" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_18" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_18" LightImage="LEGO_01Light_18" MinImage="LEGO_01Min_18" MaxImage="LEGO_01Max_18" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-60" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_19" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_19" LightImage="LEGO_01Light_19" MinImage="LEGO_01Min_19" MaxImage="LEGO_01Max_19" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-55" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_20" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_20" LightImage="LEGO_01Light_20" MinImage="LEGO_01Min_20" MaxImage="LEGO_01Max_20" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-50" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_21" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_21" LightImage="LEGO_01Light_21" MinImage="LEGO_01Min_21" MaxImage="LEGO_01Max_21" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-45" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_22" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_22" LightImage="LEGO_01Light_22" MinImage="LEGO_01Min_22" MaxImage="LEGO_01Max_22" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-40" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_23" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_23" LightImage="LEGO_01Light_23" MinImage="LEGO_01Min_23" MaxImage="LEGO_01Max_23" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-35" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_24" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_24" LightImage="LEGO_01Light_24" MinImage="LEGO_01Min_24" MaxImage="LEGO_01Max_24" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-30" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_25" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_25" LightImage="LEGO_01Light_25" MinImage="LEGO_01Min_25" MaxImage="LEGO_01Max_25" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-25" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_26" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_26" LightImage="LEGO_01Light_26" MinImage="LEGO_01Min_26" MaxImage="LEGO_01Max_26" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-20" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_27" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_27" LightImage="LEGO_01Light_27" MinImage="LEGO_01Min_27" MaxImage="LEGO_01Max_27" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-15" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_28" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_28" LightImage="LEGO_01Light_28" MinImage="LEGO_01Min_28" MaxImage="LEGO_01Max_28" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-10" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_29" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_29" LightImage="LEGO_01Light_29" MinImage="LEGO_01Min_29" MaxImage="LEGO_01Max_29" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="-5" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_30" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_30" LightImage="LEGO_01Light_30" MinImage="LEGO_01Min_30" MaxImage="LEGO_01Max_30" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="0" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_31" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_31" LightImage="LEGO_01Light_31" MinImage="LEGO_01Min_31" MaxImage="LEGO_01Max_31" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="5" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_32" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_32" LightImage="LEGO_01Light_32" MinImage="LEGO_01Min_32" MaxImage="LEGO_01Max_32" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="10" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_33" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_33" LightImage="LEGO_01Light_33" MinImage="LEGO_01Min_33" MaxImage="LEGO_01Max_33" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="15" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_34" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_34" LightImage="LEGO_01Light_34" MinImage="LEGO_01Min_34" MaxImage="LEGO_01Max_34" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="20" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_35" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_35" LightImage="LEGO_01Light_35" MinImage="LEGO_01Min_35" MaxImage="LEGO_01Max_35" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="25" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_36" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_36" LightImage="LEGO_01Light_36" MinImage="LEGO_01Min_36" MaxImage="LEGO_01Max_36" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="30" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_37" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_37" LightImage="LEGO_01Light_37" MinImage="LEGO_01Min_37" MaxImage="LEGO_01Max_37" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="35" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_38" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_38" LightImage="LEGO_01Light_38" MinImage="LEGO_01Min_38" MaxImage="LEGO_01Max_38" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="40" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_39" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_39" LightImage="LEGO_01Light_39" MinImage="LEGO_01Min_39" MaxImage="LEGO_01Max_39" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="45" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_40" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_40" LightImage="LEGO_01Light_40" MinImage="LEGO_01Min_40" MaxImage="LEGO_01Max_40" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="50" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_41" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_41" LightImage="LEGO_01Light_41" MinImage="LEGO_01Min_41" MaxImage="LEGO_01Max_41" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="55" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_42" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_42" LightImage="LEGO_01Light_42" MinImage="LEGO_01Min_42" MaxImage="LEGO_01Max_42" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="60" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_43" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_43" LightImage="LEGO_01Light_43" MinImage="LEGO_01Min_43" MaxImage="LEGO_01Max_43" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="65" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_44" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_44" LightImage="LEGO_01Light_44" MinImage="LEGO_01Min_44" MaxImage="LEGO_01Max_44" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="70" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_45" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_45" LightImage="LEGO_01Light_45" MinImage="LEGO_01Min_45" MaxImage="LEGO_01Max_45" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="75" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_46" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_46" LightImage="LEGO_01Light_46" MinImage="LEGO_01Min_46" MaxImage="LEGO_01Max_46" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="80" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_47" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_47" LightImage="LEGO_01Light_47" MinImage="LEGO_01Min_47" MaxImage="LEGO_01Max_47" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="85" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_48" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_48" LightImage="LEGO_01Light_48" MinImage="LEGO_01Min_48" MaxImage="LEGO_01Max_48" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="90" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_49" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_49" LightImage="LEGO_01Light_49" MinImage="LEGO_01Min_49" MaxImage="LEGO_01Max_49" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="95" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_50" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_50" LightImage="LEGO_01Light_50" MinImage="LEGO_01Min_50" MaxImage="LEGO_01Max_50" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="100" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_51" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_51" LightImage="LEGO_01Light_51" MinImage="LEGO_01Min_51" MaxImage="LEGO_01Max_51" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="105" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_52" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_52" LightImage="LEGO_01Light_52" MinImage="LEGO_01Min_52" MaxImage="LEGO_01Max_52" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="110" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_53" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_53" LightImage="LEGO_01Light_53" MinImage="LEGO_01Min_53" MaxImage="LEGO_01Max_53" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="115" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_54" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_54" LightImage="LEGO_01Light_54" MinImage="LEGO_01Min_54" MaxImage="LEGO_01Max_54" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="120" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_55" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_55" LightImage="LEGO_01Light_55" MinImage="LEGO_01Min_55" MaxImage="LEGO_01Max_55" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="125" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_56" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_56" LightImage="LEGO_01Light_56" MinImage="LEGO_01Min_56" MaxImage="LEGO_01Max_56" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="130" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_57" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_57" LightImage="LEGO_01Light_57" MinImage="LEGO_01Min_57" MaxImage="LEGO_01Max_57" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="135" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_58" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_58" LightImage="LEGO_01Light_58" MinImage="LEGO_01Min_58" MaxImage="LEGO_01Max_58" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="140" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_59" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_59" LightImage="LEGO_01Light_59" MinImage="LEGO_01Min_59" MaxImage="LEGO_01Max_59" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="145" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>
+<AcquisitionSettingsTableName UseOffAxisPosition="true" Active="true" ParkDetector="false" Type="LEGO_01_60" CameraName="II" CurrentReference="0" PlateOffset="OpenPlateOffset" DarkImage="LEGO_01Dark_60" LightImage="LEGO_01Light_60" MinImage="LEGO_01Min_60" MaxImage="LEGO_01Max_60" LightReference="8000" DarkReference="4000" MinReference="446" MinImageMeanGV="446" MaxReference="10220" MaxImageMeanGV="10255" LightPlateOffset="LightPlateOffset" DarkPlateOffset="DarkPlateOffset" GammaCorrectionMethod="2" Voltage="100" Current="200" Spot="0" LockZAxis="true" ZAxis="-1.997" UAxis="0" VAxis="0" WAxis="0" AAxis="150" BAxis="-1.2067502946167712" CAxis="0" PixelPerMM="1" Angle="0" Elevation="0" LockAngle="false" Average="25" Integration="1" Exposure="151" Gain="0" AdcLow="0" AdcHigh="0" EntryWindowSize="76.199999999999989" ObjectDetectorDistance="165" DetectorPixelSize="0.05" ScanSpeed="100" Zoom="false" FStop="15" SFTAlgorithmName="SFT" SFTAlgorithmVersion="9.0.0.1"> 
+   <TableOffset xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <X>0</X>
+       <Y>0</Y>
+   </TableOffset>
+   <Pixel xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+       <Width>1536</Width>
+       <Height>864</Height>
+       <Height>864</Height>
+   </Pixel>
+</AcquisitionSettingsTableName>

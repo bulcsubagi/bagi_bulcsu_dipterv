@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<ChangeLog xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" InspectionProgramId="d310ea80-1f91-4955-9044-d921210e1c4f" InspectionProgramVersion="1">
+  <ChangeRecords>
+    <TeachAndGoRecord Name="2025-08-12 11:14:58.439" ChangeRecordType="TeachAndGoCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:14:58.4391515+02:00" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:24:37.2869617+02:00" Version="1" />
+    <SaveInspectionProjectRecord Name="LEGO_0812" ChangeRecordType="SaveCommand" AffectedId="d310ea80-1f91-4955-9044-d921210e1c4f" TimeStamp="2025-08-12T11:27:41.2089594+02:00" Version="1" />
+  </ChangeRecords>
+</ChangeLog>

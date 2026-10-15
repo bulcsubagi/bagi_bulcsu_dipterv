@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<AcqSequence xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" CompilerVersion="1.2" CompilerType="Automatic" InspectionProgramId="d310ea80-1f91-4955-9044-d921210e1c4f" InspectionProgramVersion="1" CreatedBySystem="XT3Plus-4325" CreationTime="2025-08-12T11:27:41.2049702+02:00">
+  <Stages>
+    <AcqSequenceStage Locked="false">
+      <Steps>
+        <AcqStep AcquisitionOrder="0" Id="2" AcqImplementationId="LEGO_01_2" Mandatory="false">
+          <AxisTupel xsi:type="XYZABCPosition" X="-103.903" Y="155.197754" Z="-1.997" A="12" B="-1.2067502737045288" C="0" />
+          <Items>
+            <ItemRelation ItemId="cca32b24-6bc3-4ce8-88be-a032dc467228" />
+          </Items>
+        </AcqStep>
+        <AcqStep AcquisitionOrder="1" Id="1" AcqImplementationId="LEGO_01_1" Mandatory="false">
+          <AxisTupel xsi:type="XYZUVPosition" X="-103.903" Y="155.197998" Z="-1.997" U="0" V="0" />
+          <Items>
+            <ItemRelation ItemId="25c850f5-2e6e-4b23-95a0-a0496d02523f" />
+          </Items>
+        </AcqStep>
+      </Steps>
+      <DependsOnItemIds />
+    </AcqSequenceStage>
+  </Stages>
+  <AcqImplementations>
+    <AcqImplementation Id="LEGO_01_1" Name="LEGO_01_1">
+      <MachineGeometry xsi:type="PerspectiveGeometry">
+        <Description>
+          <EntryWindowSize>
+            <Width>135.46666666666664</Width>
+            <Height>76.199999999999989</Height>
+          </EntryWindowSize>
+          <MMPerPixel>
+            <Width>1</Width>
+            <Height>1</Height>
+          </MMPerPixel>
+          <DetectorPixels>
+            <Width>1536</Width>
+            <Height>864</Height>
+          </DetectorPixels>
+          <BorderSize>50</BorderSize>
+          <ObjectDetectorDistance>165</ObjectDetectorDistance>
+          <ZAxis>-1.997</ZAxis>
+          <DetectorAxis>
+            <X>0</X>
+            <Y>0</Y>
+          </DetectorAxis>
+          <TableOffset>
+            <X>0</X>
+            <Y>0</Y>
+          </TableOffset>
+        </Description>
+      </MachineGeometry>
+    </AcqImplementation>
+    <AcqImplementation Id="LEGO_01_2" Name="LEGO_01_2">
+      <MachineGeometry xsi:type="PerspectiveGeometry">
+        <Description>
+          <EntryWindowSize>
+            <Width>135.46666666666664</Width>
+            <Height>76.199999999999989</Height>
+          </EntryWindowSize>
+          <MMPerPixel>
+            <Width>1</Width>
+            <Height>1</Height>
+          </MMPerPixel>
+          <DetectorPixels>
+            <Width>1536</Width>
+            <Height>864</Height>
+          </DetectorPixels>
+          <BorderSize>50</BorderSize>
+          <ObjectDetectorDistance>165</ObjectDetectorDistance>
+          <ZAxis>-1.997</ZAxis>
+          <DetectorAxis>
+            <X>0</X>
+            <Y>0</Y>
+          </DetectorAxis>
+          <TableOffset>
+            <X>0</X>
+            <Y>0</Y>
+          </TableOffset>
+        </Description>
+      </MachineGeometry>
+    </AcqImplementation>
+  </AcqImplementations>
+  <AcqStepGroups />
+</AcqSequence>
