@@ -2,7 +2,7 @@
   "pipeline": {
     "name": "Volume_postproc_development",
     "global": {
-        "input_folder": "reconstruction_data\\progress_2026_10_12_23_32.mat",
+        "input_folder": "reconstruction_data\\progress_2026_10_18_11_05.mat",
         "number_of_recordings": 60,
         "recon_angle_offset": 0,
         "pixel_size_at_detector": 0.0742,

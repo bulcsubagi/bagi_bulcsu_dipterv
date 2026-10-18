@@ -1,10 +1,12 @@
 %% main.m
-% Bagi Bulcsú Diploma munka
+% Bulcsú Bagi masters thesis
 %
-% Required dependency:
-%   yamlread() from the MATLAB File Exchange
-%   "Read and Write YAML files" package.
-%
+% Required dependencies:
+%   Astra toolbox (3rd party toolbox)
+%   Statistics and machine learning toolbox
+%   Paralell computing toolbox
+%   Image processing toolbox
+%   
 % Each pipeline stage must have the interface:
 %   state = stageFunction(state, params)
 
