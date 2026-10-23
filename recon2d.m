@@ -10,14 +10,16 @@ offset = params.recon_angle_offset;
 detector_to_target = params.detector_target_distance;
 detector_pixel_size = params.pixel_size_at_detector;
 target_pixel_size =  params.pixel_size_at_target;
-source_to_target = calcSource2Target(detector_to_target, detector_pixel_size, target_pixel_size );
+source_to_target = calcSource2Target(detector_to_target, detector_pixel_size, target_pixel_size);
 
 debug = params.debug;
 
 step = 360/number_of_recordings; %deg
-angles = deg2rad((0:step:(360-step))+offset); %rad`
+angles = deg2rad((0:step:(360-step))-offset); %rad
 
 angles = angles - (angles>(2*pi))*(2*pi); %convering back to [0 2pi)
+
+angles = 2*pi -angles;
 
 start_slice = params.start_slice;
 end_slice = params.end_slice;
@@ -25,6 +27,13 @@ num_of_slice = params.num_of_slice;
 
 slices = ceil(linspace(start_slice, end_slice, num_of_slice));
 
+algo = params.algo;
+
+if(algo == "SIRT" || algo =="SART" || algo == "ART" || algo=="CGLS")
+    iter = params.iter;
+else
+    iter = 1;
+end
 
 min_x= recon_size(1)*voxel_size*-0.5;
 max_x= -min_x;
@@ -35,7 +44,7 @@ vol_geom = astra_create_vol_geom(recon_size(1), recon_size(2),  min_x, max_x, mi
 
 proj_geom = astra_create_proj_geom('fanflat', detector_pixel_size, size(input,2), angles,source_to_target, detector_to_target );
 
-for slice_index = 1:numel(slices) 
+for slice_index = 1:numel(slices)
     slice = slices(slice_index);
 
     for n = 1:number_of_recordings %itarating over the projections
@@ -49,20 +58,71 @@ for slice_index = 1:numel(slices)
 
     sinogram_id = astra_mex_data2d('create', '-sino', proj_geom, sinogram);
 
-    cfg = astra_struct('SIRT');
-    cfg.ReconstructionDataId = rec_id;
-    cfg.ProjectionDataId = sinogram_id;
-    cfg.ProjectorId = proj_id;
-
     % Available algorithms:
     % ART, SART, SIRT, CGLS, FBP
-
     % Create the algorithm object from the configuration structure
-    alg_id = astra_mex_algorithm('create', cfg);
 
-    astra_mex_algorithm('iterate', alg_id,70);
+    if debug
+        fprintf("Algorithm Used: "+ algo+ " Iteration number: " + iter + "\n")
+    end
 
-    output (slice_index,:,:) = astra_mex_data2d('get', rec_id);
+    switch(algo)
+        case "SIRT"
+            cfg = astra_struct('SIRT');
+            cfg.ProjectionDataId = sinogram_id;
+            cfg.ReconstructionDataId = rec_id;
+            cfg.ProjectorId = proj_id;
+
+            alg_id = astra_mex_algorithm('create', cfg);
+
+            astra_mex_algorithm('iterate', alg_id,iter);
+
+        case "SART"
+            cfg = astra_struct('SART');
+            cfg.ProjectionDataId = sinogram_id;
+            cfg.ReconstructionDataId = rec_id;
+            cfg.ProjectorId = proj_id;
+
+            alg_id = astra_mex_algorithm('create', cfg);
+
+            astra_mex_algorithm('iterate', alg_id,iter);
+
+        case "ART"
+            cfg = astra_struct('ART');
+            cfg.ProjectionDataId = sinogram_id;
+            cfg.ReconstructionDataId = rec_id;
+            cfg.ProjectorId = proj_id;
+
+            alg_id = astra_mex_algorithm('create', cfg);
+
+            astra_mex_algorithm('iterate', alg_id,iter);
+
+        case "BP" %<--------------------------------------------debuggolni
+            cfg = astra_struct('BP');
+            cfg.ProjectionDataId = sinogram_id;
+            cfg.ReconstructionDataId = rec_id;
+            cfg.ProjectorId = proj_id;
+
+            alg_id = astra_mex_algorithm('create', cfg);
+
+            astra_mex_algorithm('run', alg_id);
+
+        case "CGLS"
+            cfg = astra_struct('CGLS');
+            cfg.ProjectionDataId = sinogram_id;
+            cfg.ReconstructionDataId = rec_id;
+            cfg.ProjectorId = proj_id;
+
+            alg_id = astra_mex_algorithm('create', cfg);
+
+            astra_mex_algorithm('iterate', alg_id,iter);
+
+        otherwise
+            error(("No such reconstruction algorithim as: "+algo) )
+
+    end
+
+    output(slice_index,:,:) = astra_mex_data2d('get', rec_id);
 
     astra_mex_projector('delete', proj_id);
     astra_mex_algorithm('delete', alg_id);
