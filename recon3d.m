@@ -17,14 +17,17 @@ source_to_target = calcSource2Target(detector_to_target, detector_pixel_size, ta
 
 debug = params.debug;
 algo = params.algo;
-iter =  params.iter;
 
 step = 360/number_of_recordings; %deg
-angles = deg2rad((0:step:(360-step))+offset); %rad
+angles = deg2rad((0:step:(360-step))-offset); %rad
 
 angles = angles - (angles>(2*pi))*(2*pi); %convering back to [0 2pi)
 
 angles = 2*pi -angles;
+
+if(algo == "SIRT3D_CUDA" || algo =="CGLS3D_CUDA")
+    iter = params.iter;
+end
 
 min_x= recon_size(1)*voxel_size*-0.5;
 max_x= -min_x;
@@ -40,6 +43,10 @@ proj_geom = astra_create_proj_geom('cone', detector_pixel_size, detector_pixel_s
 rec_id = astra_mex_data3d('create', '-vol', vol_geom);
 
 proj_id = astra_mex_data3d('create', '-proj3d', proj_geom, sinogram);
+
+if debug
+    fprintf("Algorithm Used: "+ algo+ " Iteration number: " + iter + "\n")
+end
 
 switch(algo)
     case "FDK_CUDA"
