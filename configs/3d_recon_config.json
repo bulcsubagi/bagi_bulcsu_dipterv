@@ -7,7 +7,7 @@
         "recon_angle_offset": 0,
         "recon_center_offset": 7,
         "pixel_size_at_detector": 0.0742,
-        "pixel_size_at_target": 0.02,
+        "pixel_size_at_target": 0.02841726618705,
         "detector_target_distance": 360,
         "voxel_size": 0.02,
         "voxel_coutnt": [400,400,800]

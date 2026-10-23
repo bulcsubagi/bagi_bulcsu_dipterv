@@ -2,11 +2,11 @@
   "pipeline": {
     "name": "2dCtReconstructionDevelopment",
     "global": {
-        "input_folder": "measurement_data\\3_dc_motor\\LEGO_0812.dc_motor.",
+        "input_folder": "measurement_data\\3_batmobile\\LEGO_0812.batmobile.",
         "number_of_recordings": 60,
-        "recon_angle_offset": 0,
+        "recon_angle_offset": -15,
         "pixel_size_at_detector": 0.0742,
-        "pixel_size_at_target": 0.02,
+        "pixel_size_at_target": 0.02841726618705,
         "detector_target_distance": 360,
         "voxel_size": 0.04,
         "voxel_coutnt": [800,400,400]
@@ -76,10 +76,12 @@
             "enabled": true,
             "function": "recon2d",
             "params": {
-                "start_slice": 1,
-                "end_slice": 1000,
-                "num_of_slice": 100,
-                "debug" : true
+                "algo": "BP",
+                "iter": 150,
+                "start_slice": 500,
+                "end_slice": 501,
+                "num_of_slice": 1,
+                "debug" : false
             }
         },
         {
