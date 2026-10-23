@@ -1,6 +1,5 @@
 function output = volume_view(input, params)
 type = params.type;
-style = params.style;
 voxel_size = params.voxel_size;
 
 
@@ -11,6 +10,7 @@ elseif (type == "volumeSegmenter")
     volumeSegmenter(input)
 
 elseif (type == "volshow")
+    style= params.style;
     sx = voxel_size;
     A = [sx 0 0 0; 0 sx 0 0; 0 0 sx 0; 0 0 0 1];
     tform = affinetform3d(A);
@@ -18,8 +18,15 @@ elseif (type == "volshow")
     perc = prctile(input, [1,99], "all");
     cmap = jet(256);
 
+    if isfield(params, 'parts')
+        tmp = zeros(size(input), "like", input);
+        for i = params.parts(:).'
+            tmp = tmp + input .* (input == i);  %%ez mi;rt mukodik
+        end
+    end 
+
     viewer = viewer3d();
-    volshow(input, Parent=viewer, Colormap=cmap,RenderingStyle=style,Transformation=tform, DisplayRange=[perc(1), perc(2)]);
+    volshow(tmp, Parent=viewer, Colormap=cmap, Alphamap="cubic", RenderingStyle=style,Transformation=tform, DisplayRange=[perc(1), perc(2)]);
     viewer.ScaleBar = "on";
     viewer.RenderingQuality = "high";
     

@@ -2,23 +2,63 @@
   "pipeline": {
     "name": "Volume_postproc_development",
     "global": {
-        "input_folder": "reconstruction_data\\progress_2026_10_18_11_05.mat",
+        "input_folder": "reconstruction_data\\lego_szep.mat",
         "number_of_recordings": 60,
         "recon_angle_offset": 0,
         "pixel_size_at_detector": 0.0742,
-        "pixel_size_at_target": 0.02,
+        "pixel_size_at_target": 0.02841726,
         "detector_target_distance": 360,
         "voxel_size": 0.04,
         "voxel_coutnt": [800,400,400]
         },
     "steps": [
         {
-          "name": "Volume Segmenting",
+          "name": "Binarize volume",
           "enabled": true,
-          "function": "segment_volume",
+          "function": "binarize_volume",
           "params": {
               "debug": true,
-              "segmenting": true
+              "methode": "otsu",
+              "majority_filter": false
+          }
+        },
+        {
+          "name": "kmeans Segmenting",
+          "enabled": true,
+          "function": "kmeans_segment_volume",
+          "params": {
+              "debug": true,
+              "k": 3,
+              "lambda": 10,
+              "postproc": true
+          }
+        },
+        {
+          "name": "geometric filtering",
+          "enabled": false,
+          "function": "geometric_segment_voulme",
+          "params": {
+              "debug": true,
+              "connectedness": 26
+          }
+        },
+                {
+          "name": "size filtering",
+          "enabled": false,
+          "function": "segment_size_filter",
+          "params": {
+              "debug": true,
+              "limit": 1
+          }
+        },
+                        {
+          "name": "STL export",
+          "enabled": false,
+          "function": "save_stl",
+          "params": {
+              "debug": true,
+              "parts": [1],
+              "save_path": "output_data\\"
           }
         },
         {
