@@ -13,8 +13,8 @@
 clear;
 clc;
 
-%% Paths
-configFile = "configs\3d_recon_config.json";
+%% Config Path
+configFile = "configs\2D_recon_config.json";
 % configFile = "configs\postproc_config.json";
 
 %% Load configuration
@@ -29,9 +29,13 @@ fprintf('Number of configured steps: %d\n\n', numel(steps));
 
 fprintf('[%02d] STARTING   %-20s \n', 0, "Data loading");
 tStart = tic;
-data = loadData(cfg.pipeline.global.input_folder, cfg.pipeline.global.number_of_recordings);
+[data, global_params] = loadData(cfg.pipeline.global.input_folder, cfg.pipeline.global.number_of_recordings);
 fprintf('[%02d] FINISHED %-20s in %.3f seconds\n',0,"Data loading", toc(tStart));
 
+
+if ~isempty(global_params)
+    cfg.pipeline.global=global_params;
+end
 
 for k = 1:numel(cfg.pipeline.steps)
 
