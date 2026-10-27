@@ -24,6 +24,8 @@ else
         idx = repmat({':'}, 1, ndims(working_data));
         idx{slicedim} = n;
         img = squeeze(working_data(idx{:}));
+        cmap = jet(256);
+        img = ind2rgb(round(img * 255) + 1, cmap);
         writeVideo(v, img);
     end
 
