@@ -23,11 +23,14 @@ elseif (type == "volshow")
         for i = params.parts(:).'
             tmp = tmp + input .* (input == i);  %%ez mi;rt mukodik
         end
+    else
+        tmp = input;
     end 
 
     viewer = viewer3d();
     volshow(tmp, Parent=viewer, Colormap=cmap, Alphamap="cubic", RenderingStyle=style,Transformation=tform, DisplayRange=[perc(1), perc(2)]);
     viewer.ScaleBar = "on";
+    viewer.SpatialUnits= 'mm';
     viewer.RenderingQuality = "high";
     
 else 
