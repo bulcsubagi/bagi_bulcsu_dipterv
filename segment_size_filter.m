@@ -8,7 +8,7 @@ voxel_volume = params.voxel_size^3;
 voxel_limit = ceil(params.limit / voxel_volume);
 
 % Count voxels belonging to each label.
-counts = accumarray(input(input > 0), 1);
+counts = accumarray(double(input(input > 0)), 1);
 
 % Identify segments smaller than the threshold.
 small_labels = find(counts < voxel_limit);
