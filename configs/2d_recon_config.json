@@ -76,12 +76,12 @@
             "enabled": true,
             "function": "recon2d",
             "params": {
-                "algo": "BP",
-                "iter": 150,
+                "algo": "CGLS",
+                "iter": 100,
                 "start_slice": 500,
                 "end_slice": 501,
                 "num_of_slice": 1,
-                "debug" : false
+                "debug" : true
             }
         },
         {
@@ -95,7 +95,7 @@
         },
         {
           "name": "Save Video",
-          "enabled": true,
+          "enabled": false,
           "function": "video_generator",
           "params": {
               "save_path": "output_data\\",

@@ -1,0 +1,28 @@
+{
+  "pipeline": {
+    "name": "mtf eval development",
+    "global": {
+        "input_folder": "reconstruction_data\\progress_2026_11_02_00_35.mat",
+        "number_of_recordings": 60,
+        "recon_angle_offset": 0,
+        "pixel_size_at_detector": 0.0742,
+        "pixel_size_at_target": 0.02841726,
+        "detector_target_distance": 360,
+        "voxel_size": 0.08,
+        "voxel_coutnt": [800,400,400]
+        },
+    "steps": [
+        {
+          "name": "MTF",
+          "enabled": true,
+          "function": "calc_mtf",
+          "params": {
+              "debug": true,
+              "slice_number": 400,
+              "save_name": "test",
+              "save_path": "output_data\\mtf\\test_001.mat"
+          }
+        }
+    ]
+  }
+}

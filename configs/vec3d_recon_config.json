@@ -1,0 +1,97 @@
+{
+  "pipeline": {
+    "name": "3dvecCtReconstructionDevelopment",
+    "global": {
+        "input_folder": "measurement_data\\3_dc_motor\\LEGO_0812.dc_motor.",
+        "number_of_recordings": 60,
+        "recon_angle_offset": 0,
+        "recon_center_offset": 7,
+        "pixel_size_at_detector": 0.0742,
+        "pixel_size_at_target": 0.02841726618705,
+        "detector_target_distance": 360,
+        "voxel_size": 0.02,
+        "voxel_coutnt": [400,400,800]
+        },
+    "steps": [
+        {
+            "name": "Missaligned Axis Correction",
+            "enabled": true,
+            "function": "axis_corr",
+            "params": {
+                "reference_data_folder": "measurement_data\\3_corr\\LEGO_0812.coax.",
+                "bin_threshold": 4000,
+                "hor_half_size": 600,
+                "ver_half_size": 350,
+                "frame_mutiplyer": 2.5,
+                "debug": false
+            }
+        },
+        {
+            "name": "Beam Hardening Correction",
+            "enabled": false,
+            "function": "beam_hardening_corr",
+            "params": {
+                "ref_image_path": "measurement_data\\gamma\\LEGO_0812.gamma_test.1.png",
+                "ref_line_integral": [0, 2, 4, 5.9, 7.8, 9.8],
+                "ref_bbox": [
+                    [
+                        [122, 232],
+                        [94, 229]
+                    ],
+                    [
+                        [372, 442],
+                        [327, 551]
+                    ],
+                    [
+                        [501, 569],
+                        [329, 542]
+                    ],
+                    [
+                        [613, 680],
+                        [321, 542]
+                    ],
+                    [
+                        [715, 781],
+                        [317, 540]
+                    ],
+                    [
+                        [829, 883],
+                        [308, 542]
+                    ]
+                ],
+                "debug": false
+            }
+        },
+        {
+            "name": "3D vector reconstruction",
+            "enabled": true,
+            "function": "reconvec3d",
+            "params": {
+                "debug" : true,
+                "recordings_in_plain": 60,
+                "plain_positions": [-2,0,2],
+                "iter" : 100,
+                "algo" : "SIRT3D_CUDA"
+            }
+        },
+                {
+          "name": "Volume view",
+          "enabled": true,
+          "function": "volume_view",
+          "params": {
+              "type": "volumeView",
+              "style": "CinematicRendering"
+          }
+                },
+        {
+            "name": "Save Progres",
+            "enabled": false,
+            "function": "save_progres",
+            "params": {
+                "save_path": "reconstruction_data\\",
+                "debug" : true
+            }
+        }
+    ]
+  }
+}

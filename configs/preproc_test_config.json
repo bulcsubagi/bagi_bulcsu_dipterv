@@ -1,0 +1,86 @@
+{
+  "pipeline": {
+    "name": "prepoc_development",
+    "global": {
+        "input_folder": "measurement_data\\high_res_dc\\high_res.dc_highres.",
+        "number_of_recordings": 300,
+        "recon_angle_offset": 0,
+        "pixel_size_at_detector": 0.0742,
+        "pixel_size_at_target": 0.02841726618705,
+        "detector_target_distance": 360,
+        "voxel_size": 0.04,
+        "voxel_coutnt": [800,400,400]
+        },
+    "steps": [
+        {
+            "name": "flat correction",
+            "enabled": true,
+            "function": "image_noise_correction",
+            "params": {
+                "offset" : 129,
+                "step_size" : 256,
+                "debug": false
+            }
+        },
+        {
+            "name": "Missaligned Axis Correction",
+            "enabled": true,
+            "function": "axis_corr",
+            "params": {
+                "reference_data_folder": "measurement_data\\high_res_corr\\high_res.high_res_corr_upper.",
+                "bin_threshold": 4000,
+                "hor_half_size": 600,
+                "ver_half_size": 350,
+                "frame_mutiplyer": 2.5,
+                "debug": false
+            }
+        },
+        {
+            "name": "Beam Hardening Correction",
+            "enabled": false,
+            "function": "beam_hardening_corr",
+            "params": {
+                "ref_image_path": "measurement_data\\gamma\\LEGO_0812.gamma_test.1.png",
+                "ref_line_integral": [0, 2, 4, 5.9, 7.8, 9.8],
+                "ref_bbox": [
+                    [
+                        [122, 232],
+                        [94, 229]
+                    ],
+                    [
+                        [372, 442],
+                        [327, 551]
+                    ],
+                    [
+                        [501, 569],
+                        [329, 542]
+                    ],
+                    [
+                        [613, 680],
+                        [321, 542]
+                    ],
+                    [
+                        [715, 781],
+                        [317, 540]
+                    ],
+                    [
+                        [829, 883],
+                        [308, 542]
+                    ]
+                ],
+                "debug": false
+            }
+        },
+        {
+          "name": "Save Video",
+          "enabled": true,
+          "function": "video_generator",
+          "params": {
+              "save_path": "output_data\\",
+              "slicedim": 1,
+              "debug" : false
+          }
+        }
+    ]
+  }
+}
