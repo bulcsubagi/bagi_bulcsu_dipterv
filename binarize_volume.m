@@ -5,7 +5,7 @@ majotity_filter = params.majority_filter;
 
 switch methode
     case "threshold"
-        threshold = param.treshold;
+        threshold = param.threshold;
         vol_bin = input > threshold;
         if debug
             fprintf("Applied threshold binarization.\n");
@@ -20,8 +20,8 @@ switch methode
             fprintf("Applied Otsu binarization. Threshold Choosen at %f .\n", otsu_data);
         end
 
-    case "relative threshold"
-        threshold = param.treshold;
+    case "relative_threshold"
+        threshold = param.threshold;
         inmin = min(input,[], "all");
         inmax = max(input, [], "all");
         threshold = inmin + threshold * (inmax - inmin);
