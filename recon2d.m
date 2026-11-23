@@ -44,6 +44,12 @@ vol_geom = astra_create_vol_geom(recon_size(1), recon_size(2),  min_x, max_x, mi
 
 proj_geom = astra_create_proj_geom('fanflat', detector_pixel_size, size(input,2), angles,source_to_target, detector_to_target );
 
+if debug
+    figure()
+    astra_geom_visualize(proj_geom,vol_geom)
+    axis equal
+end
+
 for slice_index = 1:numel(slices)
     slice = slices(slice_index);
 
@@ -97,7 +103,7 @@ for slice_index = 1:numel(slices)
 
             astra_mex_algorithm('iterate', alg_id,iter);
 
-        case "BP" %<--------------------------------------------debuggolni
+        case "BP"
             cfg = astra_struct('BP');
             cfg.ProjectionDataId = sinogram_id;
             cfg.ReconstructionDataId = rec_id;

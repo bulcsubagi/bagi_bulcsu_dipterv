@@ -46,6 +46,10 @@ proj_id = astra_mex_data3d('create', '-proj3d', proj_geom, sinogram);
 
 if debug
     fprintf("Algorithm Used: "+ algo+ " Iteration number: " + iter + "\n")
+    
+    figure()
+    astra_geom_visualize(proj_geom,vol_geom)
+    axis equal
 end
 
 switch(algo)
