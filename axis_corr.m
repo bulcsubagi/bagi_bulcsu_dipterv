@@ -21,7 +21,16 @@ output = zeros(measure_num, ver_half_size*frame_mutiplyer, hor_half_size*frame_m
 size_rot_img = size(output);
 
 for n = 1:measure_num    
-    bboxes(n) = regionprops(squeeze(image_bin(n,:,:)), 'Centroid', 'Orientation');
+    tmp = regionprops(squeeze(image_bin(n,:,:)), 'Centroid', 'Orientation', 'Area');
+
+    if isscalar(tmp)
+        bboxes(n) = tmp;
+    else
+        % Select the largest detected region when multiple objects are present.
+        [~, largestIdx] = max([tmp.Area]);
+        bboxes(n) = tmp(largestIdx);
+    end 
+    
     
     cent = bboxes(n).Centroid;
     ori = bboxes(n).Orientation;
