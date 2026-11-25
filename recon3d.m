@@ -27,6 +27,8 @@ angles = 2*pi -angles;
 
 if(algo == "SIRT3D_CUDA" || algo =="CGLS3D_CUDA")
     iter = params.iter;
+else
+    iter = 1;
 end
 
 min_x= recon_size(1)*voxel_size*-0.5;
