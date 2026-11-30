@@ -1,0 +1,14 @@
+upper position:
+
+        "pixel_size_at_target": 0.02841726618705,
+        "detector_target_distance": 360,
+
+middle position:
+
+        "pixel_size_at_target": 0.0406185567,
+        "detector_target_distance": 253.779,
+
+low position:
+
+        "pixel_size_at_target": 0.02841726618705,
+        "detector_target_distance": 360,

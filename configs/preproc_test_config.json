@@ -17,14 +17,13 @@
             "enabled": true,
             "function": "image_noise_correction",
             "params": {
-                "offset" : 129,
-                "step_size" : 256,
+                "mask_path": "measurement_data\\flat_corr_mask.mat",
                 "debug": false
             }
         },
         {
             "name": "Missaligned Axis Correction",
-            "enabled": true,
+            "enabled": false,
             "function": "axis_corr",
             "params": {
                 "reference_data_folder": "measurement_data\\high_res_corr\\high_res.high_res_corr_upper.",
