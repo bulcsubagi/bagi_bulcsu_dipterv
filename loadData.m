@@ -2,6 +2,8 @@ function [data, out_params] = loadData(folder_path, number_of_recodings)
 
 end_of_path = folder_path(end-3:end);
 
+data = zeros(number_of_recodings, 864, 1536);
+
 if end_of_path == ".mat"
     load(string(folder_path), 'input')
     load(string(folder_path), 'params')
