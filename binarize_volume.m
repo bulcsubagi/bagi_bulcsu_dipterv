@@ -2,10 +2,11 @@ function output = binarize_volume(input, params)
 debug = params.debug;
 methode = params.methode;
 majotity_filter = params.majority_filter;
+true_bin = params.true_bin;
 
 switch methode
     case "threshold"
-        threshold = param.threshold;
+        threshold = params.threshold;
         vol_bin = input > threshold;
         if debug
             fprintf("Applied threshold binarization.\n");
@@ -21,7 +22,7 @@ switch methode
         end
 
     case "relative_threshold"
-        threshold = param.threshold;
+        threshold = params.threshold;
         inmin = min(input,[], "all");
         inmax = max(input, [], "all");
         threshold = inmin + threshold * (inmax - inmin);
@@ -41,6 +42,11 @@ if majotity_filter
     vol_bin = bwmorph3(vol_bin, "majority");
 end
 
-output = input.*vol_bin;
+
+if true_bin
+    output = double(vol_bin);
+else
+    output = input.*vol_bin;
+end
 end
 
