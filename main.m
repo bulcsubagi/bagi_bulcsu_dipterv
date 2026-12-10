@@ -15,9 +15,7 @@ clc;
 close all
 
 %% Config Path
-% configFile = "configs\vec3d_recon_config.json";
-% configFile = "configs\postproc_config.json";
-configFile = "configs\preproc_test_config.json";
+configFile = "configs\3d_recon_config.json";
 
 %% Load configuration
 cfg = jsondecode(fileread(configFile));
