@@ -11,4 +11,4 @@ middle position:
 low position:
 
         "pixel_size_at_target": 0.02841726618705,
-        "detector_target_distance": 360,
+        "detector_target_distance": 46.74,
