@@ -13,10 +13,10 @@ input_range = max(input(:)) - input_min;
 working_data = (input - input_min) / max(input_range, eps);
 
 if size(working_data, 1) == 1
-    filename = save_path + "\slice_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm')) + ".png";
+    filename = save_path + "\slice_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm_ss')) + ".png";
     imwrite(squeeze(working_data), filename);
 else
-    filename = "video_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm')) + ".avi";
+    filename = "video_"+ string(datetime('now', 'Format','yyyy_MM_dd_HH_mm_ss')) + ".avi";
     v = VideoWriter(save_path + filename);
     open(v)
 
