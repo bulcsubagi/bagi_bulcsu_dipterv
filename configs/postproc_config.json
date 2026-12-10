@@ -2,13 +2,13 @@
   "pipeline": {
     "name": "Volume_postproc_development",
     "global": {
-        "input_folder": "reconstruction_data\\progress_2026_11_02_00_41.mat",
+        "input_folder": "D:\\size\\old\\3dprint.mat",
         "number_of_recordings": 60,
         "recon_angle_offset": 0,
         "pixel_size_at_detector": 0.0742,
-        "pixel_size_at_target": 0.02841726,
+        "pixel_size_at_target": 0.0294,
         "detector_target_distance": 360,
-        "voxel_size": 0.08,
+        "voxel_size": 0.05,
         "voxel_coutnt": [800,400,400]
         },
     "steps": [
@@ -24,7 +24,7 @@
         },
         {
           "name": "kmeans Segmenting",
-          "enabled": false,
+          "enabled": true,
           "function": "kmeans_segment_volume",
           "params": {
               "debug": true,
@@ -35,25 +35,35 @@
         },
         {
           "name": "geometric filtering",
-          "enabled": false,
+          "enabled": true,
           "function": "geometric_segment_voulme",
           "params": {
               "debug": true,
               "connectedness": 26
-          }
+          }   
         },
                 {
           "name": "size filtering",
-          "enabled": false,
+          "enabled": true,
           "function": "segment_size_filter",
           "params": {
               "debug": true,
               "limit": 1
           }
         },
+                {
+          "name": "void_filling",
+          "enabled": true,
+          "function": "remove_voids",
+          "params": {
+              "debug": true,
+              "connectedness": 26,
+              "limit": 1
+          }   
+        },
                         {
           "name": "STL export",
-          "enabled": false,
+          "enabled": true,
           "function": "save_stl",
           "params": {
               "debug": true,
@@ -66,8 +76,8 @@
           "enabled": true,
           "function": "volume_view",
           "params": {
-              "type": "volumeView",
-              "style": "CinematicRendering"
+              "type": "volshow",
+              "style": "VolumeRendering"
               }
         }
     ]

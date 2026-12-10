@@ -17,16 +17,16 @@
             "enabled": true,
             "function": "image_noise_correction",
             "params": {
-                "mask_path": "measurement_data\\flat_corr_mask.mat",
+                "mask_path": "configs\\flat_corr_mask.mat",
                 "debug": false
             }
         },
         {
             "name": "Missaligned Axis Correction",
-            "enabled": false,
+            "enabled": true,
             "function": "axis_corr",
             "params": {
-                "reference_data_folder": "measurement_data\\high_res_corr\\high_res.high_res_corr_upper.",
+                "reference_data_folder": "measurement_data\\high_res_corr\\high_res.high_res_corr.",
                 "bin_threshold": 4000,
                 "hor_half_size": 600,
                 "ver_half_size": 350,
