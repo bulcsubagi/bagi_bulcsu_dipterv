@@ -1,0 +1,724 @@
+<?xml version="1.0"?>
+<InspectionProgram xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="LEGO_0812" Version="3" FormatVersion="5.0" Id="d310ea80-1f91-4955-9044-d921210e1c4f" ItemTreeRootId="134e0388-7016-4fc5-9f85-9b1a780400fe">
+  <ItemTreeRoot Name="_LEGO_0812" Id="134e0388-7016-4fc5-9f85-9b1a780400fe" ItemType="Board" Bounds="-871.902999999999,-276.802246093749,0,1536.00000012207,864.000244093749,1.6">
+    <Childs>
+      <InspectionItemGroup Name="1" Id="483677f5-b8f8-4f85-a79f-61e952acc3f5" ItemType="Module" Bounds="-871.402999999998,-276.302246093748,0,1535.00000012206,863.000244093746,1.6">
+        <Childs>
+          <InspectionItemGroup Name="Dummy" Id="b9566eab-db03-4ecf-8391-0005846988da" ItemType="Device" Bounds="-767.499999999998,-431.500122093748,0,1535.00000012206,863.000244093746,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.903,155.197876,0,1">
+            <Childs>
+              <InspectionItem Name="Dummy" Id="25c850f5-2e6e-4b23-95a0-a0496d02523f" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999996,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,0.499999999999005,-0.499877999999995,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <ExecutionConditions />
+                <CommandIds>
+                  <guid>409d65c9-9507-4424-8513-e13630e4dee9</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="cca32b24-6bc3-4ce8-88be-a032dc467228" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,0.500000122069011,-0.500122093749013,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <ExecutionConditions />
+                <CommandIds>
+                  <guid>ee5dcf5a-a142-4b1c-99df-e5b73cd0e37e</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="a002b8e2-831f-4b0c-a5b9-b6c00208aa6b" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,0.500000122069352,-0.500122093749496,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <ExecutionConditions />
+                <CommandIds>
+                  <guid>9e8e073f-83d9-4785-a625-76cb6677bd02</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="9dcb2ff6-7798-464b-a6bd-4bbd4a3f4bf0" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,0.500244262694309,-0.500122093749496,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <ExecutionConditions />
+                <CommandIds>
+                  <guid>18edacb8-2216-4e47-b7bc-ac27e9bd2ba3</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="04f46a4f-2c78-4533-b690-107810a43aa1" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>119f318a-5e00-48ce-be9a-f4bef903da6d</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="bec6bc68-2607-4419-9a94-4962abfd3dc4" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>97ceab6d-dccf-4f9f-b500-040ad69f2dd9</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="2210a878-ca67-48d3-a46c-b605705685fa" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999996,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402756000001,154.697754,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>59537b2f-3996-4899-8fa6-ba58b6ea4d18</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="075e734f-9e9d-451d-ae0e-0bd0d65fafc8" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>2a98c11d-dde6-4513-96da-2ea9e251d742</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="4ff07e0a-1103-4a0d-84e0-fce73f3fd141" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>0ab559eb-7a60-416c-a42a-0357a5e15e72</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="be45ce9d-a913-4d1c-a794-ad6933762341" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>9e703481-380e-4a6e-88c6-a78170a49df0</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="31a4dd94-498d-4526-9f97-8cc6c9bb1d29" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>d42525ba-e790-426c-aa92-65d4bde4513b</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="ee3d20e1-5536-4ee9-b95e-be49021aed0c" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>a090fea2-44e0-46d5-81c0-82725c0bf615</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="a1906144-a914-447d-b5bd-ea4899b77e58" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>c90e1b64-d1ed-4055-9488-11accddce8b6</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="9552f8d1-060f-4273-8a94-403e4e15d33f" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>ab280053-d85f-424c-95a6-1e27fba59549</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="fc79f17a-6c72-4884-84ec-fc3d78f0a20b" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>7040e10b-3438-455a-a7ba-e4352e4be107</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="41abea5e-d4d6-4fe3-b1e2-e1c3a7a60367" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>dac98013-cd9b-4ee8-acaf-52d3b08ae403</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="10c4b262-fdcb-408d-aec3-e7598ec48c38" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>0a4f1245-d710-4388-ab93-48d68d6b2ef4</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="252fc43a-6b2f-4552-b94d-bb90b56e0da4" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999996,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402756000001,154.697754,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>10d0d894-b7dc-4e2b-abc3-b9e4255b6b66</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="9cf74285-a104-4fd8-9786-2ca58255b34d" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>0d8541af-7605-40ce-92ae-1a00c8532625</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="16469adf-8dd5-4bf3-9e1f-e1d767b9b048" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>e8d00520-0cf9-42ea-8a3e-687e3095ddda</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="ef027839-e7c7-4dbf-847e-9ec9108ccdeb" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>4954cdb6-ec9c-48f9-beb3-ab254b883ad9</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="b36af490-d9e4-47b9-987b-902a2c3e8895" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402999877931,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>f3c22c09-b942-44a6-8d0d-8d2fdbfdf071</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="5600bdea-59e9-412e-8f19-56887fa7f042" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>9e06e128-04aa-429a-b60b-a3c270c9c719</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="2c0e2c6d-76a8-480f-9c51-4cd4969543ba" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>3df92ae6-8dc0-41bd-bdd0-9ab1f3192639</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="630e7dec-9533-4588-99c5-ce3e81dffe33" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>dbba87a5-d3ca-4790-b50d-722282447801</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="c4c88efc-a399-4867-94c0-c2d8b8e16fca" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>9522d93c-963c-46f2-af6a-fca8959ad2b8</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="525d3047-a9eb-4b40-8087-6d5739389f20" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>950b3f66-2348-453d-a8fd-04f9565017b3</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="3cf03fe8-1134-40ee-8014-3864f60b5e81" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>2842bcaa-09a4-4128-a780-0f81358f4263</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="35f355e7-42a9-46cc-b762-06009242baf8" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>cd24207f-a6de-4930-8dcc-2905b5725027</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="96fdd136-b378-42f9-91c2-3a854c3c2ce8" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>66cc7a26-a61d-44bf-aeeb-cedbf327551a</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="c4eddfe2-95e0-4d03-b5fb-4cf55f5bf2f9" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>2b0bcc86-8400-4295-abf0-80118bb8c9df</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="93e4dff0-187a-4d8a-a0d8-93cad8ccd6bc" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>8432020b-d0dc-4573-90fb-968f49174cb8</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="f3200c3d-e385-4e0c-bb3e-bff564fd14c2" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>3da9167d-c84f-4641-9587-dcea0355682e</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="bbbe78dc-fd66-4eb6-b1db-920e1379bd5a" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>1cba8320-0960-4f13-a99d-6400b419cd4d</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="a5e9b907-fd63-49a5-a09a-8b08c3a10826" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>7e16c9be-c3a8-4f5d-8268-61b6d6ef56fd</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="3a48baf3-775d-4b17-b786-8425b7752a7e" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>96415d87-ca7c-42b1-9c2a-49e38308742e</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="e0ab0b39-ec5b-434c-b330-4621ab105a24" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>24565a95-b109-4e6a-8109-d47f2fee1452</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="5f794a7f-7132-4bf0-8cfd-b7afe54e5079" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>080f8ead-ed3f-4e87-a997-7caec04a3fca</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="afba1a20-c43d-458a-b5fa-23a4e83666f1" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>358c626c-64af-408d-93ab-f47f92efd70e</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="08852ce6-6b3e-4fc5-9b39-07789e4a7281" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>2e669251-3ebf-4902-b295-67271ef27040</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="bcd68287-a3b8-4bba-a198-1511f1a0fc64" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>eb3d7925-5015-42f9-aa69-3067cada514c</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="6cb30963-f048-4766-904b-0c6db5e12aed" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>e794c6be-6faf-4e4a-90de-46acf7712a95</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="f7ce31a8-9140-4493-aa29-f196ac019341" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>10fe1690-1b5b-4a97-a2bb-96a2fd3703df</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="29e2e21d-4e70-41e1-9296-201b5c7f3bf8" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>ec0f4488-c35b-439c-bc30-1f71e2ec2544</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="47c8a6dd-7373-4c2c-912f-363aaf2c4a45" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>f8fbce44-56b0-4d0e-8e5b-af28354b8bcd</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="31b0660a-55fe-48e8-908c-e0e6a4cd8473" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>103eb088-ae8f-42e1-a6d6-945b16447032</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="fe2baac3-18dc-4181-a5c5-12b88c9d2335" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>6c32d555-0148-45d0-9995-bbbed7b965e7</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="cac48fa3-fd75-49e8-adaf-92cb04b35305" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>d7af6098-122e-46a3-8f67-4e26479687a6</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="c83cb4e4-2c91-424f-90ca-1ff021a5c308" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>157f08d7-d628-4a43-8955-bb3a7425308e</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="20253270-6b38-497e-b933-3631c3cc353b" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>e4630020-10b5-4d67-ab6b-bc5d9a910000</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="1895c5b2-63da-4bb6-9710-c9f0f4e02721" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>b37960c3-e002-4e41-9318-18893cb23822</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="8921afcd-19c7-465e-a03e-de518deea2e9" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>afa0d62a-0004-4e9e-bd39-125f2e37b32f</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="6b876f7a-f8d7-4b17-8b08-64d6af16af45" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>aceff3a4-badf-4aa1-802b-1468307ccb2b</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="fec83422-25c3-4d91-93ac-3a9535e098fa" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>feb06951-ff0c-47c2-a937-730d7dea9f85</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="d873e1c3-40df-4da7-81ff-5f364dc860ba" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>f5cee354-3a13-4492-9e1b-743ad037555d</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="3f0a2c9b-fdfa-46b9-a544-5df57e709196" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>c28509f8-5f1f-44e7-90d1-da61bfcd25ef</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="7f4552e7-9096-4309-b79c-0078b6ae4b68" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>2fedb30f-defe-4949-afd7-f94bd2415fb2</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="0c6ce7c2-e59f-4497-9e81-eb485991541c" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>00889f5d-4f0f-4a87-bb30-bbbd893e281c</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="50fdf08f-f048-4644-85e3-4df7b31b230d" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>82f85509-d66c-47f2-9a07-ac9d20fe3a3b</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+              <InspectionItem Name="Dummy" Id="9c9dfb07-4c0c-4d86-938c-b87011de9e23" ItemType="Item" Bounds="-767.999999999997,-430.999999999998,0,1534.99999999999,862.999999999997,0" Transform="1,0,0,0,0,1,0,0,0,0,1,0,-103.402755737306,154.697753906251,0,1" LayerId="5c5122a2-bdb3-4ca3-8891-eed867924f81">
+                <CommandIds>
+                  <guid>78235379-225e-45f0-88f4-e62ff4268d28</guid>
+                  <guid>4087b690-8dd7-411d-808e-c39ba0f2e106</guid>
+                  <guid>ba40e320-c2b6-473b-8bca-4d5277dded98</guid>
+                </CommandIds>
+              </InspectionItem>
+            </Childs>
+          </InspectionItemGroup>
+        </Childs>
+      </InspectionItemGroup>
+    </Childs>
+  </ItemTreeRoot>
+  <InspectionCommands>
+    <AcqCommand Name="Dummy" Id="409d65c9-9507-4424-8513-e13630e4dee9" VoiSize="1,1,0" AcqTypeSpecId="089dda74-f5c8-4f27-9d33-4da5bb6ac2ed">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AlgCommand Name="Dummy" Id="ba40e320-c2b6-473b-8bca-4d5277dded98">
+      <CommandType>Clf</CommandType>
+      <AlgorithmAction AlgorithmName="Dummy" AlgorithmVersion="5.0.0.0" />
+    </AlgCommand>
+    <AlgCommand Name="Dummy" Id="4087b690-8dd7-411d-808e-c39ba0f2e106">
+      <CommandType>Alg</CommandType>
+      <AlgorithmAction AlgorithmName="Dummy" AlgorithmVersion="5.0.0.0" />
+    </AlgCommand>
+    <AcqCommand Name="Dummy" Id="ee5dcf5a-a142-4b1c-99df-e5b73cd0e37e" VoiSize="1,1,0" AcqTypeSpecId="9edf0d54-15a3-4b1b-81a2-5ed381cee9bb">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="9e8e073f-83d9-4785-a625-76cb6677bd02" VoiSize="1,1,0" AcqTypeSpecId="345f30d9-9d1c-48b9-8dd9-9019537688cf">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="18edacb8-2216-4e47-b7bc-ac27e9bd2ba3" VoiSize="1,1,0" AcqTypeSpecId="ba68f0d6-2690-4826-aed7-e667b7afb1e7">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="119f318a-5e00-48ce-be9a-f4bef903da6d" VoiSize="1,1,0" AcqTypeSpecId="81bd3d29-6834-4846-ba02-fbc80b7e9f4f">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="97ceab6d-dccf-4f9f-b500-040ad69f2dd9" VoiSize="1,1,0" AcqTypeSpecId="939dad22-5fcc-406b-8ae6-656609ba1f91">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="59537b2f-3996-4899-8fa6-ba58b6ea4d18" VoiSize="1,1,0" AcqTypeSpecId="44ce6130-7031-4322-ae4e-1416efe00173">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="2a98c11d-dde6-4513-96da-2ea9e251d742" VoiSize="1,1,0" AcqTypeSpecId="350a6674-4766-4a35-b1fc-e0161ea5a53c">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="0ab559eb-7a60-416c-a42a-0357a5e15e72" VoiSize="1,1,0" AcqTypeSpecId="16d650b2-db98-4f97-90c0-b5a4c444729d">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="9e703481-380e-4a6e-88c6-a78170a49df0" VoiSize="1,1,0" AcqTypeSpecId="4774d72d-3f04-421e-8f6c-70759f391c1f">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="d42525ba-e790-426c-aa92-65d4bde4513b" VoiSize="1,1,0" AcqTypeSpecId="00d44b4a-9b50-48d8-8bd5-c65985833757">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="a090fea2-44e0-46d5-81c0-82725c0bf615" VoiSize="1,1,0" AcqTypeSpecId="25e5f806-1637-49d2-89bd-57ee3c22b168">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="c90e1b64-d1ed-4055-9488-11accddce8b6" VoiSize="1,1,0" AcqTypeSpecId="9998afa3-1d53-4791-8903-187232dfed8d">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="ab280053-d85f-424c-95a6-1e27fba59549" VoiSize="1,1,0" AcqTypeSpecId="e8758bbb-8b2e-4c5b-b79a-2efa80fcf2e8">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="7040e10b-3438-455a-a7ba-e4352e4be107" VoiSize="1,1,0" AcqTypeSpecId="04ea86c2-6165-4219-8ae5-e2798bf1054f">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="dac98013-cd9b-4ee8-acaf-52d3b08ae403" VoiSize="1,1,0" AcqTypeSpecId="b1fb1949-31ef-4fa3-b93b-cfaf81b5cb0a">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="0a4f1245-d710-4388-ab93-48d68d6b2ef4" VoiSize="1,1,0" AcqTypeSpecId="0441a212-62d3-4409-8df1-78f715fa078e">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="10d0d894-b7dc-4e2b-abc3-b9e4255b6b66" VoiSize="1,1,0" AcqTypeSpecId="fc66d439-e517-43e1-a3ab-418ad997a5c0">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="0d8541af-7605-40ce-92ae-1a00c8532625" VoiSize="1,1,0" AcqTypeSpecId="e9b232c0-d4e1-4008-a77d-2d7c24c91f68">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="e8d00520-0cf9-42ea-8a3e-687e3095ddda" VoiSize="1,1,0" AcqTypeSpecId="e8668208-f918-4679-9368-25ef3303b72c">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="4954cdb6-ec9c-48f9-beb3-ab254b883ad9" VoiSize="1,1,0" AcqTypeSpecId="0d9609e7-b920-462a-8668-4fec955e738a">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="f3c22c09-b942-44a6-8d0d-8d2fdbfdf071" VoiSize="1,1,0" AcqTypeSpecId="1f29afcc-e5f3-450a-9220-3f33d49bb011">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="9e06e128-04aa-429a-b60b-a3c270c9c719" VoiSize="1,1,0" AcqTypeSpecId="d8ea9424-9555-4658-bef3-779236f209b7">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="3df92ae6-8dc0-41bd-bdd0-9ab1f3192639" VoiSize="1,1,0" AcqTypeSpecId="32bbf47b-0793-4c28-acf1-b71964bdc214">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="dbba87a5-d3ca-4790-b50d-722282447801" VoiSize="1,1,0" AcqTypeSpecId="c2ee1186-a683-4168-9008-d05c0492fea9">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="9522d93c-963c-46f2-af6a-fca8959ad2b8" VoiSize="1,1,0" AcqTypeSpecId="1726324a-f2c6-4815-936f-02d8834edad5">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="950b3f66-2348-453d-a8fd-04f9565017b3" VoiSize="1,1,0" AcqTypeSpecId="7b789cc5-0d71-4396-a53e-959c933ae3f1">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="2842bcaa-09a4-4128-a780-0f81358f4263" VoiSize="1,1,0" AcqTypeSpecId="50b42657-81b3-4dfa-b704-c725535729b3">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="cd24207f-a6de-4930-8dcc-2905b5725027" VoiSize="1,1,0" AcqTypeSpecId="027a9a5c-5d35-495b-93c6-f4d47d1d54d8">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="66cc7a26-a61d-44bf-aeeb-cedbf327551a" VoiSize="1,1,0" AcqTypeSpecId="6185be42-b151-4e30-b4ce-5119f1290df5">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="2b0bcc86-8400-4295-abf0-80118bb8c9df" VoiSize="1,1,0" AcqTypeSpecId="e2321252-d446-4c34-ad76-364d7124b9e9">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="8432020b-d0dc-4573-90fb-968f49174cb8" VoiSize="1,1,0" AcqTypeSpecId="de4a2c1f-2a7b-4b1d-8d97-4be7a6560f98">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="3da9167d-c84f-4641-9587-dcea0355682e" VoiSize="1,1,0" AcqTypeSpecId="6f9dab96-4a73-45a4-867f-ee2d30cbd8b8">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="1cba8320-0960-4f13-a99d-6400b419cd4d" VoiSize="1,1,0" AcqTypeSpecId="a9690c07-6bd4-4b18-9985-7fc4a794adf0">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="7e16c9be-c3a8-4f5d-8268-61b6d6ef56fd" VoiSize="1,1,0" AcqTypeSpecId="38fbe883-3134-4b8b-80f3-3669ba122c12">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="96415d87-ca7c-42b1-9c2a-49e38308742e" VoiSize="1,1,0" AcqTypeSpecId="4aa328db-493c-42c9-804c-91174c143794">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="24565a95-b109-4e6a-8109-d47f2fee1452" VoiSize="1,1,0" AcqTypeSpecId="870d4639-d268-4a0a-a10b-78168f228e51">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="080f8ead-ed3f-4e87-a997-7caec04a3fca" VoiSize="1,1,0" AcqTypeSpecId="02436b27-81b1-4238-b21b-1c39145c3460">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="358c626c-64af-408d-93ab-f47f92efd70e" VoiSize="1,1,0" AcqTypeSpecId="fc385f9b-0a12-4dd3-84bf-6e3957cbf95c">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="2e669251-3ebf-4902-b295-67271ef27040" VoiSize="1,1,0" AcqTypeSpecId="7a2f3e20-bf4a-49b6-93c1-8c593b761ede">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="eb3d7925-5015-42f9-aa69-3067cada514c" VoiSize="1,1,0" AcqTypeSpecId="3a060682-7d80-4092-bd74-90af3b714be6">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="e794c6be-6faf-4e4a-90de-46acf7712a95" VoiSize="1,1,0" AcqTypeSpecId="174f9318-b3c7-45c0-b1ba-800986ef856d">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="10fe1690-1b5b-4a97-a2bb-96a2fd3703df" VoiSize="1,1,0" AcqTypeSpecId="65a87008-df15-4f0f-bfe8-b77a57494f03">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="ec0f4488-c35b-439c-bc30-1f71e2ec2544" VoiSize="1,1,0" AcqTypeSpecId="d0fe0e37-485a-47ea-a5dc-07c85fb059f5">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="f8fbce44-56b0-4d0e-8e5b-af28354b8bcd" VoiSize="1,1,0" AcqTypeSpecId="ef27a17b-2edd-41b3-8f50-2b5eeaab6574">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="103eb088-ae8f-42e1-a6d6-945b16447032" VoiSize="1,1,0" AcqTypeSpecId="c001ed04-e0a0-4417-8691-3382ddbbaf18">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="6c32d555-0148-45d0-9995-bbbed7b965e7" VoiSize="1,1,0" AcqTypeSpecId="a96f60a1-0fdf-4453-8643-73edee890b20">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="d7af6098-122e-46a3-8f67-4e26479687a6" VoiSize="1,1,0" AcqTypeSpecId="52448679-e760-4462-b894-e600428d19db">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="157f08d7-d628-4a43-8955-bb3a7425308e" VoiSize="1,1,0" AcqTypeSpecId="5c0fb5db-6bb3-4169-8c66-acb82c5005af">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="e4630020-10b5-4d67-ab6b-bc5d9a910000" VoiSize="1,1,0" AcqTypeSpecId="6c1af5d1-7215-46e4-ba97-9a7d1e2d7390">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="b37960c3-e002-4e41-9318-18893cb23822" VoiSize="1,1,0" AcqTypeSpecId="01edb9c6-bf4c-4a27-964d-2fac4a803d0d">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="afa0d62a-0004-4e9e-bd39-125f2e37b32f" VoiSize="1,1,0" AcqTypeSpecId="094cd785-c8a0-430c-ab52-f5d77aaa3f41">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="aceff3a4-badf-4aa1-802b-1468307ccb2b" VoiSize="1,1,0" AcqTypeSpecId="d64edb89-df44-46fa-9547-25816c1e08f2">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="feb06951-ff0c-47c2-a937-730d7dea9f85" VoiSize="1,1,0" AcqTypeSpecId="d218ab75-bd7e-4dcf-959d-797e2d07d982">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="f5cee354-3a13-4492-9e1b-743ad037555d" VoiSize="1,1,0" AcqTypeSpecId="63854346-b574-4a2d-abe7-323af2afa389">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="c28509f8-5f1f-44e7-90d1-da61bfcd25ef" VoiSize="1,1,0" AcqTypeSpecId="7405966a-ce7e-42ed-a614-b13306e988f5">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="2fedb30f-defe-4949-afd7-f94bd2415fb2" VoiSize="1,1,0" AcqTypeSpecId="9a54543a-411e-4cf8-9174-c318ac982d7b">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="00889f5d-4f0f-4a87-bb30-bbbd893e281c" VoiSize="1,1,0" AcqTypeSpecId="8b137110-2231-4a7d-af31-3ecdfcb1f1f7">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="82f85509-d66c-47f2-9a07-ac9d20fe3a3b" VoiSize="1,1,0" AcqTypeSpecId="e7706ece-a42a-4fca-8b3d-0e8a616bf9d1">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+    <AcqCommand Name="Dummy" Id="78235379-225e-45f0-88f4-e62ff4268d28" VoiSize="1,1,0" AcqTypeSpecId="158d71c5-54ed-467a-a9c7-89e177950e17">
+      <CommandType>Acq</CommandType>
+    </AcqCommand>
+  </InspectionCommands>
+  <AcqTypeSpecs>
+    <AcqTypeSpec Name="LEGO_01_1" Id="089dda74-f5c8-4f27-9d33-4da5bb6ac2ed" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_2" Id="9edf0d54-15a3-4b1b-81a2-5ed381cee9bb" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_3" Id="345f30d9-9d1c-48b9-8dd9-9019537688cf" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_4" Id="ba68f0d6-2690-4826-aed7-e667b7afb1e7" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_5" Id="81bd3d29-6834-4846-ba02-fbc80b7e9f4f" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_6" Id="939dad22-5fcc-406b-8ae6-656609ba1f91" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_7" Id="44ce6130-7031-4322-ae4e-1416efe00173" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_8" Id="350a6674-4766-4a35-b1fc-e0161ea5a53c" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_9" Id="16d650b2-db98-4f97-90c0-b5a4c444729d" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_10" Id="4774d72d-3f04-421e-8f6c-70759f391c1f" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_11" Id="00d44b4a-9b50-48d8-8bd5-c65985833757" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_12" Id="25e5f806-1637-49d2-89bd-57ee3c22b168" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_13" Id="9998afa3-1d53-4791-8903-187232dfed8d" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_14" Id="e8758bbb-8b2e-4c5b-b79a-2efa80fcf2e8" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_15" Id="04ea86c2-6165-4219-8ae5-e2798bf1054f" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_16" Id="b1fb1949-31ef-4fa3-b93b-cfaf81b5cb0a" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_17" Id="0441a212-62d3-4409-8df1-78f715fa078e" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_18" Id="fc66d439-e517-43e1-a3ab-418ad997a5c0" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_19" Id="e9b232c0-d4e1-4008-a77d-2d7c24c91f68" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_20" Id="e8668208-f918-4679-9368-25ef3303b72c" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_21" Id="0d9609e7-b920-462a-8668-4fec955e738a" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_22" Id="1f29afcc-e5f3-450a-9220-3f33d49bb011" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_23" Id="d8ea9424-9555-4658-bef3-779236f209b7" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_24" Id="32bbf47b-0793-4c28-acf1-b71964bdc214" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_25" Id="c2ee1186-a683-4168-9008-d05c0492fea9" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_26" Id="1726324a-f2c6-4815-936f-02d8834edad5" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_27" Id="7b789cc5-0d71-4396-a53e-959c933ae3f1" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_28" Id="50b42657-81b3-4dfa-b704-c725535729b3" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_29" Id="027a9a5c-5d35-495b-93c6-f4d47d1d54d8" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_30" Id="6185be42-b151-4e30-b4ce-5119f1290df5" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_31" Id="e2321252-d446-4c34-ad76-364d7124b9e9" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_32" Id="de4a2c1f-2a7b-4b1d-8d97-4be7a6560f98" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_33" Id="6f9dab96-4a73-45a4-867f-ee2d30cbd8b8" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_34" Id="a9690c07-6bd4-4b18-9985-7fc4a794adf0" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_35" Id="38fbe883-3134-4b8b-80f3-3669ba122c12" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_36" Id="4aa328db-493c-42c9-804c-91174c143794" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_37" Id="870d4639-d268-4a0a-a10b-78168f228e51" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_38" Id="02436b27-81b1-4238-b21b-1c39145c3460" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_39" Id="fc385f9b-0a12-4dd3-84bf-6e3957cbf95c" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_40" Id="7a2f3e20-bf4a-49b6-93c1-8c593b761ede" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_41" Id="3a060682-7d80-4092-bd74-90af3b714be6" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_42" Id="174f9318-b3c7-45c0-b1ba-800986ef856d" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_43" Id="65a87008-df15-4f0f-bfe8-b77a57494f03" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_44" Id="d0fe0e37-485a-47ea-a5dc-07c85fb059f5" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_45" Id="ef27a17b-2edd-41b3-8f50-2b5eeaab6574" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_46" Id="c001ed04-e0a0-4417-8691-3382ddbbaf18" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_47" Id="a96f60a1-0fdf-4453-8643-73edee890b20" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_48" Id="52448679-e760-4462-b894-e600428d19db" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_49" Id="5c0fb5db-6bb3-4169-8c66-acb82c5005af" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_50" Id="6c1af5d1-7215-46e4-ba97-9a7d1e2d7390" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_51" Id="01edb9c6-bf4c-4a27-964d-2fac4a803d0d" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_52" Id="094cd785-c8a0-430c-ab52-f5d77aaa3f41" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_53" Id="d64edb89-df44-46fa-9547-25816c1e08f2" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_54" Id="d218ab75-bd7e-4dcf-959d-797e2d07d982" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_55" Id="63854346-b574-4a2d-abe7-323af2afa389" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_56" Id="7405966a-ce7e-42ed-a614-b13306e988f5" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_57" Id="9a54543a-411e-4cf8-9174-c318ac982d7b" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_58" Id="8b137110-2231-4a7d-af31-3ecdfcb1f1f7" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_59" Id="e7706ece-a42a-4fca-8b3d-0e8a616bf9d1" ViewKind="Xray" />
+    <AcqTypeSpec Name="LEGO_01_60" Id="158d71c5-54ed-467a-a9c7-89e177950e17" ViewKind="Xray" />
+  </AcqTypeSpecs>
+  <Layers>
+    <Layer Name="Bottom" Id="5c5122a2-bdb3-4ca3-8891-eed867924f81" />
+  </Layers>
+  <HeadProperties>
+    <InspectionProgramProperty Key="ImageBorder">
+      <Value xsi:type="xsd:string">50</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="SequenceOptimizationMethod">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="ViewOptimizationMethod">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="OptimizationLevel">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="Prioritization">
+      <Value xsi:type="xsd:int">0</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="IsolateModules">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="GroupStacks">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="GroupVolumes">
+      <Value xsi:type="xsd:boolean">true</Value>
+    </InspectionProgramProperty>
+    <InspectionProgramProperty Key="ExpectedCycleTime">
+      <Value xsi:type="xsd:string">10.65</Value>
+    </InspectionProgramProperty>
+  </HeadProperties>
+  <InspectionVariants />
+</InspectionProgram>
