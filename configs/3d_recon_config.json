@@ -2,26 +2,35 @@
   "pipeline": {
     "name": "3dCtReconstructionDevelopment",
     "global": {
-        "input_folder": "measurement_data\\3_dc_motor\\LEGO_0812.dc_motor.",
+        "input_folder":"C:\\Users\\bulcsu.bagi\\Documents\\_personal\\iskola\\ct\\dipterv\\measurement_data\\batmobile_20261030\\LEGO_0812.batmobile_20261030.",
         "number_of_recordings": 60,
         "recon_angle_offset": 0,
-        "recon_center_offset": 7,
+        "recon_center_offset": 0,
         "pixel_size_at_detector": 0.0742,
-        "pixel_size_at_target": 0.02841726618705,
+        "pixel_size_at_target": 0.029433,
         "detector_target_distance": 360,
-        "voxel_size": 0.02,
+        "voxel_size": 0.05,
         "voxel_coutnt": [400,400,800]
         },
     "steps": [
+        {
+            "name": "flat correction",
+            "enabled": false,
+            "function": "image_noise_correction",
+            "params": {
+                "mask_path": "configs\\flat_corr_mask.mat",
+                "debug": false
+            }
+        },
         {
             "name": "Missaligned Axis Correction",
             "enabled": true,
             "function": "axis_corr",
             "params": {
-                "reference_data_folder": "measurement_data\\3_corr\\LEGO_0812.coax.",
+                "reference_data_folder": "C:\\Users\\bulcsu.bagi\\Documents\\_personal\\iskola\\ct\\dipterv\\measurement_data\\corr_20261030\\LEGO_0812.corr_20261030.",
                 "bin_threshold": 4000,
-                "hor_half_size": 600,
-                "ver_half_size": 350,
+                "hor_half_size": 700,
+                "ver_half_size": 300,
                 "frame_mutiplyer": 2.5,
                 "debug": false
             }
@@ -63,33 +72,63 @@
             }
         },
         {
+          "name": "Save Video",
+          "enabled": false,
+          "function": "video_generator",
+          "params": {
+              "save_path": "output_data\\",
+              "slicedim": 1,
+              "debug" : false
+          }
+        },
+        {
             "name": "3D reconstruction",
             "enabled": true,
             "function": "recon3d",
             "params": {
-                "debug" : true,
-                "iter" : 100,
-                "algo" : "SIRT3D_CUDA"
+                "debug" : false,
+                "algo" : "FDK_CUDA"
             }
+        },
+                {
+          "name": "Binarize volume",
+          "enabled": true,
+          "function": "binarize_volume",
+          "params": {
+              "debug": true,
+              "methode": "otsu",
+              "threshold": 0.6,
+              "majority_filter": true,
+              "true_bin": false
+          }
         },
                 {
           "name": "Volume view",
           "enabled": true,
           "function": "volume_view",
           "params": {
-              "type": "volumeView",
+              "type": "volshow",
               "style": "CinematicRendering"
           }
                 },
-        {
-            "name": "Save Progres",
-            "enabled": false,
-            "function": "save_progres",
-            "params": {
-                "save_path": "reconstruction_data\\",
-                "debug" : true
-            }
-        }
+                {
+          "name": "Volume view",
+          "enabled": false,
+          "function": "volume_view",
+          "params": {
+              "type": "volumeView",
+              "style": "CinematicRendering"
+          }
+                },  
+                {
+          "name": "save",
+          "enabled": false,
+          "function": "save_progres",
+          "params": {
+              "save_path": "reconstruction_data\\",
+              "debug": true
+          }
+                }
     ]
   }
 }
