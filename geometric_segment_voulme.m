@@ -1,10 +1,14 @@
 function output = geometric_segment_voulme(input, params)
-debug = params.debug; %#ok<NASGU>
+debug = params.debug; 
 
 output = zeros(size(input), 'double');
 connectedness = params.connectedness;
 segmentValues = unique(input(:));
 segmentValues(segmentValues == 0) = [];
+
+if debug
+    fprintf(string(max(segmentValues,[],'all')))
+end
 
 nextLabel = 1;
 for value = segmentValues.'
