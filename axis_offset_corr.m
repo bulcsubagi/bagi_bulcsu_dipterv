@@ -30,13 +30,11 @@ offset = size(input,2)/2 - mean(cent(:,2));
 output = input;
 offset = round(offset);
 
-if offset > 0
+if offset < 0
     output(:, 1:offset,:) = [];
-elseif offset < 0
+elseif offset > 0
     output(:, end-offset+1:end, :) = [];
 end
-
-
 
 if debug
     figure;
